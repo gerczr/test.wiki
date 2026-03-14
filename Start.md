@@ -6,4 +6,4 @@
 안녕하세요
 _This is Italic_
 
-**This is fucking goat**
+**This is goat**
